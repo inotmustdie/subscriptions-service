@@ -1,0 +1,9 @@
+.env
+.gocache/
+.gomodcache/
+.idea/
+bin/
+dist/
+tmp/
+coverage.out
+vendor/
